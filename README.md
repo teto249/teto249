@@ -6,7 +6,7 @@ Software Engineer in Riyadh. I build AI agents, full-stack web applications and 
 
 - **[Abroad Migrant](https://www.abroadmigrant.com)**: a study-abroad platform with a public website and a private administration site. Next.js, NestJS and PostgreSQL, with role-based access and two-factor login.
 - **Multi-agent marketing system**: agents that research, plan and write marketing campaigns. LangChain, LangGraph, PostgreSQL and LangSmith.
-- **Manar**: an Arabic and English AI admissions assistant that uses tool calling on a live database.
+- **Manar**: an Arabic and English AI admissions assistant that combines RAG and tool calling on a live database.
 
 The code for these is private. I'm happy to walk you through it.
 
@@ -19,10 +19,10 @@ The code for these is private. I'm happy to walk you through it.
 
 ## Tools I use
 
-**AI:** LangChain, LangGraph, OpenAI SDK, RAG, MCP, LangSmith
-**Web and backend:** TypeScript, React, Next.js, Angular, Node.js, NestJS, .NET, Python, FastAPI
-**Mobile:** React Native, Flutter
-**Data and deployment:** PostgreSQL, MySQL, Docker, GitHub Actions, Vercel, Cloudflare
+- **AI:** LangChain, LangGraph, OpenAI SDK, RAG, MCP, LangSmith
+- **Web and backend:** TypeScript, React, Next.js, Angular, Node.js, NestJS, .NET, Python, FastAPI
+- **Mobile:** React Native, Flutter
+- **Data and deployment:** PostgreSQL, MySQL, Docker, GitHub Actions, Vercel, Cloudflare
 
 ## Contact
 
