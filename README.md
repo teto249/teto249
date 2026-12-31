@@ -27,5 +27,5 @@ The code for these is private. I'm happy to walk you through it.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/altayeb-dev) | official.altayeb@gmail.com
+[Portfolio](https://it-s-me.altayebnuba.workers.dev) | [LinkedIn](https://www.linkedin.com/in/altayeb-dev) | official.altayeb@gmail.com
 
