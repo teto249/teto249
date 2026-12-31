@@ -14,6 +14,7 @@ The code for these is private. I'm happy to walk you through it.
 
 - **[HealTrip AI](https://github.com/teto249/HealTrip_AI)**: a patient decision assistant where the AI talks and the code decides.
 - **[Chat with your documents](https://github.com/teto249/Chat-with-your-RAG---Document-)**: a RAG app for PDFs with cited sources. FastAPI, Qdrant, LlamaIndex and Inngest.
+- **[VISION](https://github.com/teto249/vision-fyp-management-system)**: a final-year project management platform for universities. Next.js, Express and MySQL.
 - **[SUDA Food](https://github.com/teto249/SUDA-Food-A-Recipe-Sharing-Platform)**: a recipe-sharing platform. Next.js and SQLite.
 - **[To-do app](https://github.com/teto249/microsoft-to-do-app)**: a mobile app built with React Native and Expo.
 
